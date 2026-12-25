@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dr. Willy Rodrigues | Cirurgião-Dentista</title>
-    <!-- Favicon SVG inline (não depende de ficheiro externo) -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230891b2'/%3E%3Cstop offset='100%25' stop-color='%230e7490'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='48' fill='url(%23g)'/%3E%3Ctext x='50' y='58' text-anchor='middle' fill='%23fff' font-family='Inter,Arial,sans-serif' font-weight='700' font-size='36'%3EWR%3C/text%3E%3Cpath d='M30 68 Q50 78 70 68' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="logo-wr.png.jpeg">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- FontAwesome para Ícones -->
@@ -24,17 +24,7 @@
     <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-xs">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
             <a href="#" class="flex items-center gap-3">
-                <svg class="w-10 h-10 rounded-full shadow-md shadow-cyan-600/15 shrink-0" viewBox="0 0 100 100" aria-label="Logo Dr. Willy Rodrigues">
-                    <defs>
-                        <linearGradient id="wrGradHeader" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#0891b2" />
-                            <stop offset="100%" stop-color="#0e7490" />
-                        </linearGradient>
-                    </defs>
-                    <circle cx="50" cy="50" r="48" fill="url(#wrGradHeader)" />
-                    <text x="50" y="57" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="35" letter-spacing="-1.5">WR</text>
-                    <path d="M 30 68 Q 50 79 70 68" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" opacity="0.9" />
-                </svg>
+                <img src="logo-wr.png.jpeg" alt="Logo Dr. Willy Rodrigues" class="w-10 h-10 rounded-full object-cover shadow-md shadow-cyan-600/15 shrink-0">
                 <div>
                     <span class="block font-bold text-slate-900 leading-tight text-sm">Dr. Willy Rodrigues</span>
                     <span class="text-[11px] text-cyan-700 font-medium tracking-wide">CRO 182526-SP</span>
@@ -135,4 +125,39 @@
                             <span class="block text-xl font-bold text-cyan-600">Chácara Santo Antônio</span>
                             <span class="text-[11px] text-slate-500">São Paulo - SP</span>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRATAMENTOS -->
+    <section id="tratamentos" class="py-12 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <h2 class="text-xs font-bold text-cyan-600 tracking-wider uppercase mb-1">Especialidades</h2>
+                <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">Tratamentos Odontológicos</h3>
+                <p class="text-slate-600 font-light text-sm">Cuidados completos para devolver a saúde, a função e a estética ao seu sorriso.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-xs hover:shadow-md transition group">
+                    <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center text-lg mb-3 group-hover:bg-cyan-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-tooth"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900 mb-1.5 text-sm">Prevenção e Limpeza</h4>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Profilaxia, remoção de tártaro e orientações completas para manter sua gengiva e dentes saudáveis.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-xs hover:shadow-md transition group">
+                    <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center text-lg mb-3 group-hover:bg-cyan-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900 mb-1.5 text-sm">Clareamento Dental</h4>
+                    <p class="text-xs text-slate-600 font-light leading-relaxed">Técnicas seguras e modernas para clarear seus dentes e devolver o brilho natural ao seu sorriso.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-xs hover:shadow-md transition group">
+                    <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center text-lg mb-3 group-hover:bg-cyan-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-face-smile"></i>
                     </div>
